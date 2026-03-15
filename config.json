@@ -1,0 +1,103 @@
+{
+  "name": "孙广园",
+  "title": "AI算法工程师",
+  "subtitle": "专注大模型应用与Agent开发",
+  "avatar": "avatar.jpg",
+  "contact": {
+    "email": "15148506729@163.com",
+    "phone": "13651219769",
+    "location": "北京",
+    "github": "https://github.com/sunguangyuan"
+  },
+  "about": "5年+软件开发经验，2年+AI工程经验。精通大模型应用开发、RAG系统构建、Agent协议设计。擅长PyTorch、LangChain、MCP协议，具备完整的模型微调与部署能力。",
+  "skills": {
+    "AI开发": ["PyTorch", "LangChain", "LangGraph", "Hugging Face", "Qwen3", "LLaMA", "BERT"],
+    "向量数据库": ["Milvus", "FAISS", "ElasticSearch"],
+    "Agent协议": ["ReAct", "Function Call", "MCP"],
+    "后端开发": ["Python", "Java", "FastAPI", "SpringCloud"],
+    "数据库": ["MySQL", "Redis", "Neo4j", "Oracle"],
+    "DevOps": ["Docker", "vllm", "Nginx", "Linux"]
+  },
+  "experience": [
+    {
+      "company": "北京盈科创新科技有限公司",
+      "position": "AI算法工程师",
+      "period": "2024.02 - 2026.01",
+      "highlights": [
+        "负责模型部署、日常迭代及性能优化工作",
+        "主导部分项目的技术选型，对接客户需求",
+        "制定团队统一标准，推动项目维护与文档协作"
+      ]
+    },
+    {
+      "company": "北京易时空科技股份有限公司",
+      "position": "Java高级工程师",
+      "period": "2020.04 - 2024.02",
+      "highlights": [
+        "对接产品完成项目需求，参与系统架构设计",
+        "负责核心系统模块的代码开发与优化",
+        "协调各部门协作，保障项目按时交付"
+      ]
+    },
+    {
+      "company": "北京东华软医疗科技有限公司",
+      "position": "Java高级工程师",
+      "period": "2017.09 - 2020.04",
+      "highlights": [
+        "执行开发任务，完成后台各项目开发",
+        "参与code review及技术文档编写"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "内蒙古民族学院",
+      "degree": "本科",
+      "major": "软件工程",
+      "period": "2013 - 2017"
+    }
+  ],
+  "projects": [
+    {
+      "name": "上下文大模型平台",
+      "company": "北京盈科创新",
+      "period": "2025.01 - 2026.01",
+      "description": "支持公司技术和学术在大模型使用上标准化落地，提供智能问答、文档检索、精准推荐等实战级应用",
+      "achievements": [
+        "完成3000+篇PDF多模态数据精准解析，结构化文档召回准确率从77%提升至91%",
+        "设计并实现基于MCP协议的Agent架构，封装10+实验工具，工作流生成成功率从75%提升至92%",
+        "通过图识别+Function Call实现设备参数动态调用，用户操作时间从4分钟降至20秒"
+      ],
+      "tech": ["PyTorch", "MCP", "Milvus", "FastAPI", "OCR", "Mineru"]
+    },
+    {
+      "name": "智能文档助手",
+      "company": "北京盈科创新",
+      "period": "2024.02 - 2024.12",
+      "description": "为科研用户提供智能文件检索、分类、文档对比、改写等全流程服务",
+      "achievements": [
+        "使用Agent分步骤执行，解决长期任务与短期任务冲突问题",
+        "通过LoRA微调改写模型，指令遵循度提升8%，幻觉率下降5%",
+        "封装模型服务，编写docker-compose脚本部署为私有化服务"
+      ],
+      "tech": ["Agent", "PyTorch", "LoRA", "Milvus", "FastAPI", "vllm", "LangGraph"]
+    },
+    {
+      "name": "药械数据平台",
+      "company": "东华软医疗",
+      "period": "2019.09 - 2020.04",
+      "description": "整合公司20+数据库，为全业务线提供数据底层支持",
+      "achievements": [
+        "基于datax和xxl-job实现异步数据抽取与全量同步",
+        "使用canal和rocketmq保障消息实时同步",
+        "成功发布1.0版本，降低项目开发成本"
+      ],
+      "tech": ["SpringCloud", "xxl-job", "datax", "RocketMQ", "Canal", "Redis"]
+    }
+  ],
+  "certifications": [
+    "软件设计师中级证书",
+    "全国计算机二级 Java",
+    "CSDN人工智能领域优秀奖 (2024)"
+  ]
+}
